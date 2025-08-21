@@ -1,0 +1,22 @@
+{
+    "configurations": [
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:phMeter}",
+            "name": "Debug phMeter",
+            "program": "${workspaceFolder:phMeter}/.build/debug/phMeter",
+            "preLaunchTask": "swift: Build Debug phMeter"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:phMeter}",
+            "name": "Release phMeter",
+            "program": "${workspaceFolder:phMeter}/.build/release/phMeter",
+            "preLaunchTask": "swift: Build Release phMeter"
+        }
+    ]
+}
